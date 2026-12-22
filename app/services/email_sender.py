@@ -37,7 +37,7 @@ def send_email(
     opener=urllib.request.urlopen,
 ) -> EmailSendResult:
     if dry_run:
-        return EmailSendResult("dry_run", f"Would send email to {message.to}")
+        return EmailSendResult("dry_run", "Dry run, email not sent")
     if not settings.email_enabled:
         return EmailSendResult("skipped", "Email delivery is disabled")
     if not settings.resend_api_key:
