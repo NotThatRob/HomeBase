@@ -194,7 +194,8 @@ Thumbs.db
 setup_script_notes.md
 
 # AI
-.claude/
+.claude/*
+!.claude/settings.json
 CLAUDE.md
 AGENTS.md
 
