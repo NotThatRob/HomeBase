@@ -34,6 +34,7 @@ verify backups, and practice a restore.
 - [Manual Setup Troubleshooting](#manual-setup-troubleshooting)
 - [Security Notes](#security-notes)
 - [Contributing](#contributing)
+- [Contributors](#contributors)
 - [Reporting a Vulnerability](#reporting-a-vulnerability)
 - [Acknowledgments](#acknowledgments)
 - [License](#license)
@@ -495,6 +496,14 @@ As of September 2026. Pick anything that interests you.
 - [ ] Self-service password reset.
 - [ ] Protect CSV exports against spreadsheet formula injection.
 - [ ] Shared-storage login rate limiting for multi-worker deployments.
+
+## Contributors
+
+Thank you to everyone who has given their time to HomeBase:
+
+- [@ItsYoshiSaikono](https://github.com/ItsYoshiSaikono): stopped maintenance
+  digests from going to disabled users, and added the project's first tests
+  ([#10](https://github.com/NotThatRob/HomeBase/pull/10))
 
 ## Reporting a Vulnerability
 
