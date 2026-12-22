@@ -36,6 +36,7 @@ class DigestSendResult:
 def users_for_digest(db: Session, frequency: str) -> list[User]:
     return (
         db.query(User)
+        .filter(User.is_active.is_(True))
         .filter(User.email_digest_enabled.is_(True))
         .filter(User.email_digest_frequency == frequency)
         .filter(User.email != "")
@@ -47,6 +48,7 @@ def users_for_digest(db: Session, frequency: str) -> list[User]:
 def users_due_for_digest(db: Session, frequency: str, digest_time: str) -> list[User]:
     return (
         db.query(User)
+        .filter(User.is_active.is_(True))
         .filter(User.email_digest_enabled.is_(True))
         .filter(User.email_digest_frequency == frequency)
         .filter(User.email_digest_time == digest_time)
